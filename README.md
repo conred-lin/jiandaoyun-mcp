@@ -94,7 +94,7 @@ claude mcp add --transport sse jiandaoyun http://localhost:8765/sse \
 
 ## 远程部署（公网 / 局域网）
 
-如需将服务部署在远程服务器供多端共用，推荐用 Nginx 做 HTTPS 终止。
+如需将服务部署在远程服务器供多端共用，推荐用 Nginx
 
 ### 开放端口绑定（跳过 Nginx 时）
 
