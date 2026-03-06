@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# 环境变量 / 密钥
+.env
+.env.*
+*.key
+*.pem
+*.crt
+
+# macOS
+.DS_Store
+
+# Docker 运行时
+*.log

@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  jiandaoyun-mcp:
+    build: .
+    container_name: jiandaoyun-mcp
+    restart: always
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      - PYTHONUNBUFFERED=1
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
