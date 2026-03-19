@@ -160,7 +160,7 @@ async def query_records(
     elif filters:
         # 将简单 key-value 转为 eq 条件
         conditions = [
-            {"field": k, "type": "eq", "value": [str(v)]}
+            {"field": k, "method": "eq", "value": [str(v)]}
             for k, v in filters.items()
         ]
         payload["filter"] = {
